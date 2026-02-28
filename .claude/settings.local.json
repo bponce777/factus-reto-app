@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx skills:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "WebFetch(domain:developers.factus.com.co)",
+      "WebFetch(domain:www.postman.com)",
+      "WebSearch"
+    ]
+  }
+}
